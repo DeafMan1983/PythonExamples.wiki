@@ -41,4 +41,21 @@ And looks like that
 
 ![](https://files.realpython.com/media/17_4_tk_hello_win10.724293a495ad.jpg)
 
-You know how do you get initial window with widget and you learn better. And you could visit [RealPython](https://realpython.com) and you can check many examples with TKinter :) Enjoy your pythin coding and happy coding!
+You know how do you get initial window with widget and you learn better.
+
+You want save TkApp.py for example:
+
+```
+import tkinter as tk
+
+window = tk.Tk()
+label = tk.Label(text="Python rocks!")`
+label.pack()
+
+window.mainloop()
+```
+And try `out python3 TkApp.py`
+
+Then it works fine.
+
+And you could visit [RealPython](https://realpython.com) and you can check many examples with TKinter :) Enjoy your pythin coding and happy coding!

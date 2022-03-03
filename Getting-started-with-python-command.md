@@ -54,7 +54,7 @@ label.pack()
 
 window.mainloop()
 ```
-And try `out python3 TkApp.py`
+And try out `python3 TkApp.py` If you trouble problem with code then you can check my [full code](https://github.com/DeafMan1983/PythonExamples/blob/main/Examples/Tkinter/01_HelloTK.py) under Github.
 
 Then it works fine.
 

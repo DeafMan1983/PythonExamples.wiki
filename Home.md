@@ -14,3 +14,16 @@ I am hobby developer of Python and Godot, I don't have job in Germany, I would l
 3. Creating project **HelloWorld**
    * Editor Management
 
+
+
+
+
+
+
+
+
+
+
+
+4. Working with Tkinter ( Python's default userinterface )
+   * Getting started with python command

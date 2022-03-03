@@ -26,4 +26,4 @@ I am hobby developer of Python and Godot, I don't have job in Germany, I would l
 
 
 4. Working with Tkinter ( Python's default userinterface )
-   * Getting started with python command
+   * [Getting started with python command](https://github.com/DeafMan1983/PythonExamples/wiki/Getting-started-with-python-command)

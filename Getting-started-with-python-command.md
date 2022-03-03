@@ -5,7 +5,7 @@ Like other websites TKinter getting started ...
 I want tell you how does it work?
 
 Open command / terminal
-Type: `python`, `python3` ( If you are Linux user then you type with "3" because Linux's Python are parallel other old version of Python like 2.x
+Type: `python`, `python3` ( If you are Linux user then you type with "3" because Linux's Python are parallel other old version of Python like 2.x )
 
 You should be careful if python and python3 have different versions.
 We put first time with Tkinter from packages of python-installation.
